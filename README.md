@@ -3,6 +3,7 @@
 A top-down arcade prototype built with **Unity and C#** as part of the Unity Learn **Junior Programmer / Create with Code** course (Unit 2 — Basic Gameplay).
 
 Hungry animals charge toward you — move side to side and throw food to feed them before they get past you.
+![Gameplay](screenshots/gameplay-feed-the-animals.jpg)
 
 ## How to play
 
